@@ -1,0 +1,17 @@
+{
+  "animation": {
+    "cardMoveDuration": 300,
+    "cardFlipDuration": 200,
+    "victoryEffectDuration": 1000
+  },
+  "game": {
+    "initialHandSize": 4,
+    "deckSize": 26,
+    "cpuThinkTime": 500
+  },
+  "ui": {
+    "cardWidth": 60,
+    "cardHeight": 84,
+    "fieldSpacing": 20
+  }
+}
