@@ -1,4 +1,4 @@
-import Card from './components/Card';
+import Card from "./components/Card";
 
 function App() {
   return (
@@ -15,7 +15,7 @@ function App() {
         <Card suit="♦" rank="10" isVisible={true} canPlay={true} />
 
         {/* 裏面のカード */}
-        <Card suit="♣" rank="Q" isVisible={false} />
+        <Card suit="♣" rank="Q" isVisible={true} />
       </div>
     </div>
   );
